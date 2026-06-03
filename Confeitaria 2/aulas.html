@@ -1,0 +1,203 @@
+<!-- Tipo de Documento HTML5 e Definição de Idioma nativo em Português do Brasil -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Metadados de responsividade mobile e importação de estilos de suporte da academia -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/c93d7cfc40.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Aulas | Academia Gunner</title>
+</head>
+
+<body>
+    <!-- HEADER NAVBAR (Barra Fofa de Entrada Superior) -->
+    <header>
+        <div class="menu-content">
+            <h1 class="logo">Academia Gunner</h1>
+            <nav class="header-menu">
+                <ul class="list-itens">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="servicos.html">SERVIÇOS</a></li>
+                    <li><a href="aulas.html">Aulas</a></li>
+                    <li><a href="agenda.html">AGENDA</a></li>
+                    <li><a href="loja.html">LOJA</a></li>
+                    <li><a href="contatos.html">CONTATOS</a></li>
+                    
+                    <!-- Carrinho indicador dinâmico e carrinho triggers -->
+                    <li class="cart-trigger" id="cartTrigger">
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </li>
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CRONOGRAMA SEMANAL (Quadro Prático de Aulas da Academia) -->
+    <main class="page-main aulas-main">
+        <div class="page-content wide-content">
+            <!-- Título identificador e instruções da tabela -->
+            <h1 class="page-title">Grade de Aulas</h1>
+            <p class="page-subtitle">Horários semanais das nossas aulas coletivas. Escolha o seu horário favorito!</p>
+
+            <!-- Tabela estruturada contendo o quadro de datas e períodos semanais -->
+            <div class="grade-table-wrapper">
+                <table class="grade-table">
+                    <thead>
+                        <tr>
+                            <!-- Cabeçalho contendo a divisão dos dias úteis e sábados -->
+                            <th>Horário</th>
+                            <th>Segunda</th>
+                            <th>Terça</th>
+                            <th>Quarta</th>
+                            <th>Quinta</th>
+                            <th>Sexta</th>
+                            <th>Sábado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Cada linha (tr) denota um bloco de horário específico no dia dos frequentadores -->
+                        
+                        <!-- Linha 1: Período do Amanhecer (06:00) -->
+                        <tr>
+                            <td class="hora">06:00</td>
+                            <td class="aula crossfit">Crossfit</td>
+                            <td class="aula musculacao">Musculação</td>
+                            <td class="aula crossfit">Crossfit</td>
+                            <td class="aula musculacao">Musculação</td>
+                            <td class="aula crossfit">Crossfit</td>
+                            <td class="aula yoga">Yoga</td>
+                        </tr>
+                        
+                        <!-- Linha 2: Manhã Intermediária (08:00) -->
+                        <tr>
+                            <td class="hora">08:00</td>
+                            <td class="aula pilates">Pilates</td>
+                            <td class="aula yoga">Yoga</td>
+                            <td class="aula pilates">Pilates</td>
+                            <td class="aula yoga">Yoga</td>
+                            <td class="aula pilates">Pilates</td>
+                            <td class="aula crossfit">Crossfit</td>
+                        </tr>
+                        
+                        <!-- Linha 3: Manhã Tardia (10:00) -->
+                        <tr>
+                            <td class="hora">10:00</td>
+                            <td class="aula musculacao">Musculação</td>
+                            <td class="aula crossfit">Crossfit</td>
+                            <td class="aula musculacao">Musculação</td>
+                            <td class="aula crossfit">Crossfit</td>
+                            <td class="aula musculacao">Musculação</td>
+                            <td class="aula pilates">Pilates</td>
+                        </tr>
+                        
+                        <!-- Linha 4: Final da Tarde (17:00) -->
+                        <tr>
+                            <td class="hora">17:00</td>
+                            <td class="aula yoga">Yoga</td>
+                            <td class="aula pilates">Pilates</td>
+                            <td class="aula yoga">Yoga</td>
+                            <td class="aula pilates">Pilates</td>
+                            <td class="aula yoga">Yoga</td>
+                            <td class="vazio">—</td> <!-- Indicação de horário vago sem aula coletiva -->
+                        </tr>
+                        
+                        <!-- Linha 5: Início da Noite (19:00) -->
+                        <tr>
+                            <td class="hora">19:00</td>
+                            <td class="aula crossfit">Crossfit</td>
+                            <td class="aula musculacao">Musculação</td>
+                            <td class="aula crossfit">Crossfit</td>
+                            <td class="aula musculacao">Musculação</td>
+                            <td class="aula crossfit">Crossfit</td>
+                            <td class="vazio">—</td>
+                        </tr>
+                        
+                        <!-- Linha 6: Noite Tardia (21:00) -->
+                        <tr>
+                            <td class="hora">21:00</td>
+                            <td class="aula musculacao">Musculação</td>
+                            <td class="aula crossfit">Crossfit</td>
+                            <td class="aula musculacao">Musculação</td>
+                            <td class="aula crossfit">Crossfit</td>
+                            <td class="aula pilates">Pilates</td>
+                            <td class="vazio">—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Legenda colorida para indicar rapidamente as categorias das aulas e modalidades -->
+            <div class="legenda">
+                <span class="legenda-item"><span class="dot crossfit"></span> Crossfit</span>
+                <span class="legenda-item"><span class="dot musculacao"></span> Musculação</span>
+                <span class="legenda-item"><span class="dot yoga"></span> Yoga</span>
+                <span class="legenda-item"><span class="dot pilates"></span> Pilates</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- MENU DO CARRINHO (Lateral Deslizante) -->
+    <div class="carrinho-sidemenu" id="carrinhoMenu">
+        <div class="carrinho-header">
+            <h2>Carrinho</h2>
+            <button class="btn-close-carrinho" id="closeCart">&times;</button>
+        </div>
+        <div class="carrinho-itens" id="carrinhoItens">
+            <p class="cart-empty-msg">O seu carrinho está vazio.</p>
+        </div>
+        <div class="carrinho-footer">
+            <div class="carrinho-total">
+                <span>Total:</span>
+                <span id="carrinhoTotal">R$ 0,00</span>
+            </div>
+            <button class="btn-finalizar" id="btnFinalizar">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA COM ENDEREÇAMENTO FÍSICO E LINKS ÚTEIS -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <p class="footer-logo">Academia Gunner</p>
+                <p class="footer-tagline">Malhar não fica mais fácil,<br>você que fica melhor.<br>Venha fazer parte da nossa comunidade.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="aulas.html">Aulas</a></li>
+                    <li><a href="agenda.html">Agenda</a></li>
+                    <li><a href="loja.html">Loja</a></li>
+                    <li><a href="contatos.html">Contatos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Siga-nos</h4>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-square-instagram"></i> Instagram</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <div class="footer-address">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Av. Sete de Setembro, 4782<br>Batel, Curitiba – PR<br>CEP 80240-000</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Academia Gunner — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>

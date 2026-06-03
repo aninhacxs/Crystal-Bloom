@@ -1,0 +1,178 @@
+<!-- Tipo de documento HTML5 e indicação de idioma nativo em Português do Brasil -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Metadados de responsividade e caracteres padrão unificado -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/c93d7cfc40.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Agenda Crystal Bloom | Jóias Exclusivas</title>
+</head>
+
+<body>
+    <!-- HEADER DA ACADEMIA (Navegação Superior) -->
+    <header>
+        <div class="menu-content">
+            <h1 class="logo">Crystal Bloom</h1>
+            <nav class="header-menu">
+                <ul class="list-itens">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="anéis.html">ANÉIS</a></li>
+                    <li><a href="colares.html">COLARES</a></li>
+                    <li><a href="brincos.html">BRINCOS</a></li>
+                    <li><a href="pulseiras.html">PULSEIRAS</a></li>
+                    <li><a href="piercing.html">PIERCING</a></li>
+                    <li><a href="loja.html">LOJA</a></li>
+                    <li><a href="contatos.html">CONTATOS</a></li>
+                    
+                    <!-- Gatilho do carrinho dinâmico centralizado -->
+                    <li class="cart-trigger" id="cartTrigger">
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </li>
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ÁREA PRINCIPAL DO AGENDAMENTO DE EXTRAS (AULA EXPERIMENTAL) -->
+    <main class="page-main">
+        <div class="page-content">
+            <!-- Título de instrução ao visitante -->
+            <h1 class="page-title">Agendar Aula</h1>
+            <p class="page-subtitle">Experimente gratuitamente. Preencha o formulário e entraremos em contacto para confirmar a sua aula experimental.</p>
+
+            <!-- Formulário de Agendamento capturado dinamicamente por ID no main.js -->
+            <form class="form-agenda" id="formAgenda">
+
+                <!-- Grupo de Entrada: Nome do Aluno -->
+                <div class="form-group">
+                    <label for="nome"><i class="fa-solid fa-user"></i> Nome completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="O seu nome" required>
+                </div>
+
+                <!-- Grupo de Entrada: E-mail de retorno institucional -->
+                <div class="form-group">
+                    <label for="email"><i class="fa-solid fa-envelope"></i> E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="email@exemplo.com" required>
+                </div>
+
+                <!-- Grupo de Entrada: Telefone Móvel / WhatsApp -->
+                <div class="form-group">
+                    <label for="telefone"><i class="fa-solid fa-phone"></i> Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="+351 912 345 678" required>
+                </div>
+
+                <!-- Grupo de Escolha: Seleção de Modalidades ministradas na Academia -->
+                <div class="form-group">
+                    <label for="modalidade"><i class="fa-solid fa-dumbbell"></i> Modalidade de interesse</label>
+                    <select id="modalidade" name="modalidade" required>
+                        <option value="" disabled selected>Escolha uma modalidade</option>
+                        <option value="musculacao">Musculação</option>
+                        <option value="crossfit">Crossfit</option>
+                        <option value="yoga">Yoga</option>
+                        <option value="pilates">Pilates</option>
+                        <option value="personal">Personal Trainer</option>
+                    </select>
+                </div>
+
+                <!-- Grupo de Calendário: Especificação de Data -->
+                <div class="form-group">
+                    <label for="data"><i class="fa-solid fa-calendar-days"></i> Data pretendida</label>
+                    <input type="date" id="data" name="data" required>
+                </div>
+
+                <!-- Grupo de Horário: Seleção de faixa de turno -->
+                <div class="form-group">
+                    <label for="horario"><i class="fa-solid fa-clock"></i> Horário preferido</label>
+                    <select id="horario" name="horario" required>
+                        <option value="" disabled selected>Escolha um horário</option>
+                        <option value="06:00">06:00</option>
+                        <option value="08:00">08:00</option>
+                        <option value="10:00">10:00</option>
+                        <option value="17:00">17:00</option>
+                        <option value="19:00">19:00</option>
+                        <option value="21:00">21:00</option>
+                    </select>
+                </div>
+
+                <!-- Botão imperativo de envio do formulário -->
+                <button type="submit" class="form-btn">
+                    <i class="fa-solid fa-check"></i> Confirmar Agendamento
+                </button>
+
+            </form>
+            
+            <!-- Caixa oculta resgatada via JavaScript para imprimir o recibo de agendamento -->
+            <div id="feedbackMessage" class="hidden">
+                Agendamento realizado com sucesso! (Salvo localmente)
+            </div>
+        </div>
+    </main>
+
+    <!-- PAINEL DESLIZANTE DO CARRINHO DE LOJA (Lateral Extrema) -->
+    <div class="carrinho-sidemenu" id="carrinhoMenu">
+        <div class="carrinho-header">
+            <h2>Carrinho</h2>
+            <button class="btn-close-carrinho" id="closeCart">&times;</button>
+        </div>
+        <div class="carrinho-itens" id="carrinhoItens">
+            <p class="cart-empty-msg">O seu carrinho está vazio.</p>
+        </div>
+        <div class="carrinho-footer">
+            <div class="carrinho-total">
+                <span>Total:</span>
+                <span id="carrinhoTotal">R$ 0,00</span>
+            </div>
+            <button class="btn-finalizar" id="btnFinalizar">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- RODAPÉ DA ACADEMIA COM CONTATOS E LOCALIZAÇÃO -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <p class="footer-logo">Academia Gunner</p>
+                <p class="footer-tagline">Malhar não fica mais fácil,<br>você que fica melhor.<br>Venha fazer parte da nossa comunidade.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="aulas.html">Aulas</a></li>
+                    <li><a href="agenda.html">Agenda</a></li>
+                    <li><a href="loja.html">Loja</a></li>
+                    <li><a href="contatos.html">Contatos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Siga-nos</h4>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-square-instagram"></i> Instagram</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <div class="footer-address">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Av. Sete de Setembro, 4782<br>Batel, Curitiba – PR<br>CEP 80240-000</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Academia Gunner — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Lógica de Agendamento do Form e Carrinho persistido -->
+    <script src="main.js"></script>
+</body>
+
+</html>
